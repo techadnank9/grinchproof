@@ -5,3 +5,4 @@ dist
 server/elves/sleigh.config.env
 *.log
 .DS_Store
+docs/grinchproof-demo.mp4

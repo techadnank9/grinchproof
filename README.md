@@ -6,6 +6,8 @@ Every AI agent reads text from strangers. Every AI agent holds keys. Grinchproof
 
 Built at the 1Password x Grok Santa's Agenthon, San Francisco, December 12, 2026.
 
+▶ **[Watch the 80 second demo](https://github.com/techadnank9/grinchproof/blob/main/docs/grinchproof-demo-small.mp4)** (recorded in offline replay mode)
+
 ![The attack: the naughty elf leaks its key, the nice elf leaks only an op:// reference](docs/attack.png)
 
 ## The story in 60 seconds
